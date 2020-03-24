@@ -123,7 +123,7 @@
 * LaurenHill Academy (St-Laurent) 
   * **64, 121, 170**
   * (72, 128)
-* Laurier Macdonald High School (St-Leonard) 
+* Laurier Macdonald High School / John Paul I (St-Leonard) 
   * **141, 194**
   * *449*
 * Lester B. Pearson High School (Mtl-Nord) 
@@ -138,6 +138,10 @@
 * Royal Vale School (CDNNDG)
   * (103)
 * ~~Royal West Academy~~ (Gare Mtl-Ouest)
+* Vincent Massey Collegiate (Rosemont)
+  * (197)
+* Westmount High School
+  * (63, 90)
 
 ## LBPSB
 
