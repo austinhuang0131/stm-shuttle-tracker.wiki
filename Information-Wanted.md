@@ -7,12 +7,12 @@
 * Collège Saint-Louis (Lachine)
   * 191 (Has extended "jours d'école" no-stopping sign, no school bus flag)
 * Dalbé-Viau (Lachine)
-  * Many regular buses
+  * (90, 110, 191, 491, 495)
 * des Sources (DDO)
   * **208** (flag)
 * Dorval-Jean-XXIII (Dorval)
   * (202)
-* ~~du Sas~~ (special needs school probably doesn't have shuttle buses)
+* ~~du Sas~~ (special needs)
 * Félix-Leclerc (Pointe-Claire)
   * (203)
 * Monseigneur-Richard (Verdun)
@@ -21,19 +21,20 @@
   * **108** (flag)
 * Mont-Royal (Mont-Royal)
   * **92** (flag)
-* Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro)
-* Paul-Gérin-Lajoie-d'Outremont | Zone grise (Outremont)
+* Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro), ex. Riverdale (LBPSB)
+* Paul-Gérin-Lajoie-d'Outremont (Outremont)
+  * 160 (less nearby)
 * Pierre-Laporte (Mont-Royal)
   * 119 (flag without "école" but with extended "jours d'école" no-stopping sign)
   * **121** (flag without "école" but location is off-route)
-* Saint-Georges (Senneville)
-* Saint-Laurent | Zone grise (Saint-Laurent)
+* ~~Saint-Georges (Senneville)~~ (doubt if 212E possible)
+* ~~Saint-Laurent (Saint-Laurent)~~ (Bus 126 is dedicated to it)
 
 ## CSPI
 
 ## EMSB
 
-* F.A.C.E. SCHOOL (Downtown) 
+* ~~F.A.C.E. SCHOOL~~ (Downtown)
 * James Lyng High School (Le Sud-Ouest)
   * 191 (GTFS-observed, short turn of regular route)
 * John F. Kennedy High School
