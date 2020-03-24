@@ -1,3 +1,12 @@
+## Legends
+* (01): Regular routes passing by the school
+* 02: Suspected school extra, but lacks proof
+* **03**: School extra with physical proof
+* *04*: School extra with GTFS proof
+* ***05***: School extra with physical & GTFS proof
+  * The lower it is, the higher the possibility of it being tracked
+* Only high schools are considered
+
 ## CSDM
 
 * Académie De Roberval / École Georges-Vanier (Villeray)
@@ -7,7 +16,7 @@
 * École Chomedey-De Maisonneuve
   * (125)
 * École Édouard-Montpetit (Hochelaga)
-  * **32, 85** (small "École")
+  * ***32*, 85** (small "École")
 * ~~École Eulalie-Durocher (Hochelaga)~~ Metro Pie-IX
   * (85)
 * École Évangéline (Ahuntsic)
@@ -21,7 +30,7 @@
 * École Joseph-François-Perrault (St-Michel)
   * (99)
 * École La Dauversière (Ahuntsic)
-  * **180**
+  * ***180***
   * (164, 179)
 * École La Voie (CDNNDG)
   * (160)
@@ -52,7 +61,7 @@
 ## CSMB
 
 * Cavelier-De LaSalle (LaSalle)
-  * **106**
+  * ***106***
 * Collège Saint-Louis (Lachine)
   * 191 (Has extended "jours d'école" no-stopping sign, no school bus flag)
 * Dalbé-Viau (Lachine)
@@ -73,7 +82,7 @@
 * Paul-Gérin-Lajoie-d'Outremont (Outremont)
   * (160) (less nearby)
 * Pierre-Laporte (Mont-Royal)
-  * **119, 121, 179** (small "École")
+  * ***119*, 121, 179** (small "École")
 * ~~Saint-Georges (Senneville)~~ doubt if 212E possible
 * ~~Saint-Laurent (Saint-Laurent)~~ Bus 126 is dedicated
 
@@ -99,12 +108,14 @@
   * **186** (streetview spots shuttle bus, no flag)
 * La Relance / Centre Ferland (Mtl-Nord)
   * (140)
+* Amos (???)
+  * *43*
 
 ## EMSB
 
 * ~~F.A.C.E. SCHOOL~~ (Downtown)
 * James Lyng High School (Le Sud-Ouest)
-  * 191 (GTFS-observed, short turn of regular route)
+  * *191*
 * John F. Kennedy High School (Villeray)
   * (99)
 * John Grant High School (CSL) 
@@ -114,6 +125,7 @@
   * (72, 128)
 * Laurier Macdonald High School (St-Leonard) 
   * **141, 194**
+  * *449*
 * Lester B. Pearson High School (Mtl-Nord) 
   * **49**
 * Marymount Academy (CDNNDG)
@@ -122,7 +134,7 @@
   * (55)
 * LINKS High School (Ahuntsic) = Collège Regina Assumpta (FEEP)
 * Rosemount High School (Rosemont)
-  * 18 w/ Collège de Rosemont (GTFS-observed)
+  * *18* w/ Collège de Rosemont
 * Royal Vale School (CDNNDG)
   * (103)
 * ~~Royal West Academy~~ (Gare Mtl-Ouest)
@@ -132,17 +144,17 @@
 * Beaconsfield High School
   * (211) some distance away
 * Beurling Academy (Verdun)
-  * 112 w/ LCCHS? (GTFS-observed) but some distance away
+  * *112* w/ LCCHS? but some distance away
 * Horizon High School (Pointe-Claire)
   * (72, 204) some distance away
 * John Rennie High School (Pointe-Claire) 
   * (201, 202, 203, 485)
 * Lakeside Academy (Lachine)
-  * (195)
+  * *195*
   * (196, 495, 496) some distance away
 * Lasalle Community Comp. High School
   * 109, 123 (ID-less flags, "Mon-Fri" no-stopping flags)
-  * 112 (GTFS-observed) 
+  * *112*
   * (110)
 * Lindsay Place High School (Pointe-Claire)
   * (204)
@@ -166,8 +178,8 @@
   * 68 (contact)
 * Collège d’Anjou
   * **39, 69**
-* Collège de Montréal
-  * 168 see [here](https://college-montreal.qc.ca/wp-content/uploads/2019/02/Aide-memoire-pour-la-rentr%C3%A9e-2019-2020_fev.pdf) (no flag)
+* Collège de Montréal (Downtown)
+  * **168** see [here](https://college-montreal.qc.ca/wp-content/uploads/2019/02/Aide-memoire-pour-la-rentr%C3%A9e-2019-2020_fev.pdf) (no flag)
 * Collège Français Annexe Secondaire Montréal (Plateau)
   * **46**
   * 51? (contact)
@@ -183,7 +195,7 @@
 * Collège Pasteur (Cartierville)
   * (69)
 * Collège Regina Assumpta (Ahuntsic)
-  * 121 (GTFS-observed + contact)
+  * *121* (+ contact)
   * (45)
 * Collège Sainte-Anne (Lachine)
   * Empty "École" flag
@@ -263,3 +275,6 @@
   * (208)
 * Kells Academy (CDNNDG)
   * (105) some distance away
+
+## Exists on GTFS but cannot find school
+*104, 131*
