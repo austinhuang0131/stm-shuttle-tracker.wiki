@@ -73,9 +73,15 @@
   * 112 w/ LCCHS? (GTFS-observed) but some distance away
 * Horizon High School (Pointe-Claire)
   * (72, 204) some distance away
-* John Rennie High School
+* John Rennie High School (Pointe-Claire) 
+  * (201, 202, 203, 485)
 * Lakeside Academy
+  * (195)
+  * (196, 495, 496) some distance away
 * Lasalle Community Comp. High School
+  * 109, 123 (ID-less flags, "Mon-Fri" no-stopping flags)
+  * 112 (GTFS-observed) 
+  * (110)
 * Lindsay Place High School
 * Macdonald High School
 * Pierrefonds Community H.S.
