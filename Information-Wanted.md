@@ -61,7 +61,7 @@
 ## CSMB
 
 * Cavelier-De LaSalle (LaSalle)
-  * ***106***
+  * ***106*** (uses nearby 56801)
 * Collège Saint-Louis (Lachine)
   * 191 (Has extended "jours d'école" no-stopping sign, no school bus flag)
 * Dalbé-Viau (Lachine)
@@ -86,6 +86,9 @@
 * ~~Saint-Georges (Senneville)~~ doubt if 212E possible
 * ~~Saint-Laurent (Saint-Laurent)~~ Bus 126 is dedicated
 
+* CEA LaSalle - Clément
+  * **106** (fake stop 61615?)
+
 ## CSPI
 
 * Anjou
@@ -105,9 +108,11 @@
   * (81) terminus
 * de la Pointe-Aux-Trembles, has bus loop
   * **86, 187, 189**
-  * **186** (streetview spots shuttle bus, no flag)
+  * **186** (streetview spots shuttle bus, no flag; fake stop 61365)
+  * *85* (uses real stop 53981)
 * La Relance / Centre Ferland (Mtl-Nord)
   * (140)
+
 * Amos (???)
   * *43*
 
