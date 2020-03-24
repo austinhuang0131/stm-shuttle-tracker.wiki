@@ -1,2 +1,2 @@
 * [GTFS](./GTFS)
-* [Personal schedule notes](./schedule)
+* [Information Wanted](./Information Wanted)
