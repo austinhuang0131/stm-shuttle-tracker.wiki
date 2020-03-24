@@ -66,11 +66,11 @@
 * Antoine-de-St-Exupéry (St-Leonard)
   * (192)
   * Has extended no-stopping flag
-* Calixa-Lavallée
+* Calixa-Lavallée (Mtl-Nord)
   * (48, 49, 69, 439)
-* Daniel-Johnson
+* Daniel-Johnson (PAT)
   * (86, 187)
-* Henri-Bourassa
+* Henri-Bourassa (Mtl-Nord)
   * (49, 69)
   * Has empty "École" flag
 * Jean-Grou (RDP)
