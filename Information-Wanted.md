@@ -1,6 +1,6 @@
 ## CSMB
 
 * École Secondaire Pierre-Laporte
-** 119
-** 121
+ * 119
+ * 121
 
