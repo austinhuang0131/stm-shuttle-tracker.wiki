@@ -1,5 +1,6 @@
+## CSDM
+
 ## CSMB
-All high schools.
 
 * Cavelier-De LaSalle (LaSalle)
   * 106 (flag)
@@ -27,3 +28,37 @@ All high schools.
   * **121** (flag without "école" but location is off-route)
 * Saint-Georges (Senneville)
 * Saint-Laurent | Zone grise (Saint-Laurent)
+
+## CSPI
+
+## EMSB
+
+* F.A.C.E. SCHOOL (Downtown) 
+* James Lyng High School (Le Sud-Ouest)
+  * 191 (GTFS-observed, short turn of regular route)
+* John F. Kennedy High School
+John Grant High School
+* LaurenHill Academy
+* Laurier Macdonald High School
+* Lester B. Pearson High School
+* Marymount Academy (CDNNDG) 
+* MIND High School
+* LINKS High School
+* Rosemount High School
+* Royal Vale School
+* Royal West Academy
+
+## LBPSB
+
+* Beaconsfield High School
+* Beurling Academy
+* Horizon High School
+* John Rennie High School
+* Lakeside Academy
+* Lasalle Community Comp. High School
+* Lindsay Place High School
+* Macdonald High School
+* Pierrefonds Community H.S.
+* St. Thomas High School
+* Westwood High School Junior Campus
+* Westwood High School Senior Campus 
