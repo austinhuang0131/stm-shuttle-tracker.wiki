@@ -43,37 +43,44 @@
   * **208**
 * Dorval-Jean-XXIII (Dorval)
   * (202)
-* ~~du Sas~~ (special needs)
 * Félix-Leclerc (Pointe-Claire)
   * (203)
 * Monseigneur-Richard (Verdun)
   * (12)
-  * **58**
-  * **108**
+  * **58, 108**
 * Mont-Royal (Mont-Royal)
   * **92**
 * Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro), ex. Riverdale (LBPSB)
-  * (205)
-  * (213)
+  * (205, 213)
 * Paul-Gérin-Lajoie-d'Outremont (Outremont)
-  * 160 (less nearby)
+  * (160) (less nearby)
 * Pierre-Laporte (Mont-Royal)
-  * 119, 121, 179 (small "École"; can confirm 119E)
-* ~~Saint-Georges (Senneville)~~ (doubt if 212E possible)
-* ~~Saint-Laurent (Saint-Laurent)~~ (Bus 126 is dedicated to it)
+  * **119, 121, 179** (small "École")
+* ~~Saint-Georges (Senneville)~~ doubt if 212E possible
+* ~~Saint-Laurent (Saint-Laurent)~~ Bus 126 is dedicated
 
 ## CSPI
 
 * Anjou
   * (85)
-* Antoine-de-St-Exupéry
-* ~ Annexe
+* Antoine-de-St-Exupéry (St-Leonard)
+  * (192)
+  * Has extended no-stopping flag
 * Calixa-Lavallée
+  * (48, 49, 69, 439)
 * Daniel-Johnson
+  * (86, 187)
 * Henri-Bourassa
-* Jean-Grou
-* de la Pointe-Aux-Trembles
-* La Relance
+  * (49, 69)
+  * Has empty "École" flag
+* Jean-Grou (RDP)
+  * **48, 49**
+  * (81) terminus
+* de la Pointe-Aux-Trembles, has bus loop
+  * **86, 187, 189**
+  * **186** (streetview spots shuttle bus, no flag)
+* La Relance / Centre Ferland (Mtl-Nord)
+  * (140)
 
 ## EMSB
 
@@ -83,8 +90,7 @@
 * John F. Kennedy High School (Villeray)
   * (99)
 * John Grant High School (CSL) 
-  * 161 (but with triangle flag despite not being a terminus?)
-  * 162 (above)
+  * 161, 162 (with triangle flag despite not being a terminus?)
 * LaurenHill Academy (St-Laurent) 
   * **64, 121, 170**
   * (72, 128)
@@ -125,8 +131,8 @@
   * (204)
 * ~~Macdonald High School~~ probably served by John Abbott 419
 * Pierrefonds Community H.S.
-  * **68** (small "École", can confirm)
-  * 205 (confirmed by contact)
+  * **68** (small "École", contact)
+  * 205 (contact)
   * (201)
 * St. Thomas High School = Félix-Leclerc (CSMB) (Pointe-Claire)
 * ~~Westwood High School~~ off-island
@@ -160,7 +166,7 @@
 * Collège Pasteur (Cartierville)
   * (69)
 * Collège Regina Assumpta (Ahuntsic)
-  * 121 (GTFS-observed, confirmed exist but details unknown)
+  * 121 (GTFS-observed + contact)
   * (45)
 * Collège Sainte-Anne (Lachine)
   * Empty "École" flag
@@ -222,7 +228,7 @@
   * (161)
 * JPPS-Bialik School (CSL)
   * (162)
-* ~~Lower Canada College (CDNNDG)~~ confirmed from contacts
+* ~~Lower Canada College (CDNNDG)~~ contact
 * Loyola High School (CDNNDG)
   * 105? 
   * (162)
@@ -234,6 +240,7 @@
 * ~~The Study (Westmount)~~ rich area
 * ~~Trafalgar School for Girls~~ (Downtown)
 * Vanguard School (St-Laurent)
+  * (100, 202, 460)
 * ~~Villa Maria High School~~ V-M metro
 * West Island College (DDO)
   * (208)
