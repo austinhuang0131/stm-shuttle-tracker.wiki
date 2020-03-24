@@ -74,7 +74,7 @@
   * (203)
 * Monseigneur-Richard (Verdun)
   * (12)
-  * **58, 108**
+  * ***58*, 108**
 * Mont-Royal (Mont-Royal)
   * **92**
 * Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro), ex. Riverdale (LBPSB)
