@@ -1,2 +1,2 @@
 * [GTFS](./GTFS)
-* [Information Wanted](./Information Wanted)
+* [Information Wanted](./Information-Wanted)
