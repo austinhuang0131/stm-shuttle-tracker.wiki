@@ -188,8 +188,7 @@
 * École Le Savoir (Pierrefonds)
   * (68, 208, 209, 407, 468) some distance away
 * École Le Sommet - Decelles (St-Laurent)
-  * See LaurenHill (EMSB)
-  * + (16)
+  * See LaurenHill (EMSB), plus (16)
 * École Le Sommet – Deguire (St-Laurent)
   * (64, 126, 128)
 * Collège Reine-Marie / École Lucien-Guilbault (Ahuntsic)
