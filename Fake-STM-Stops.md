@@ -4,6 +4,6 @@ While most school extras use a nearby stop as its starting point, some would sim
 
 | ID | Route |School | Area | Real ID |
 |----|-------|-------|------|---------|
-|56682|58E|Mgr-Richard (CSMB)|Verdun|61570|
+|56682|58E, 108E|Mgr-Richard (CSMB)|Verdun|61570|
 |60360|28E|Dunton (CSDM)|Anjou|None|
 |61365|186E|Polyvalente PAT (CSPI)|PAT|53981|
