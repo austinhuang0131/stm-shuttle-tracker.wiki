@@ -137,7 +137,8 @@
   * *18* w/ Collège de Rosemont
 * Royal Vale School (CDNNDG)
   * (103)
-* ~~Royal West Academy~~ (Gare Mtl-Ouest)
+* Royal West Academy (Mtl-Ouest)
+  * 90, 123 (contact, 3:10pm leaving)
 * Vincent Massey Collegiate (Rosemont)
   * (197)
 * Westmount High School
