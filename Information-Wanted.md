@@ -1,35 +1,53 @@
 ## CSDM
 
-* Académie De Roberval
+* Académie De Roberval / École Georges-Vanier (Villeray)
+  * (13, 193)
 * Académie Dunton (Anjou)
   * **18, 28**
 * École Chomedey-De Maisonneuve
-* École Édouard-Montpetit
-* École Eulalie-Durocher
-* École Évangéline
+  * (125)
+* École Édouard-Montpetit (Hochelaga)
+  * **32, 85** (small "École")
+* ~~École Eulalie-Durocher (Hochelaga)~~ Metro Pie-IX
+  * (85)
+* École Évangéline (Ahuntsic)
+  * (179, 180)
 * ~~École FACE~~ (Downtown)
-* École Georges-Vanier
-* École Honoré-Mercier
-* ~~École internationale de Montréal~~
-* École Jeanne-Mance
-* École Joseph-François-Perrault
-* École La Dauversière
-* École La Voie
-* École Le Vitrail
-* École Louise-Trichet
-* École Louis-Joseph-Papineau
-* École Louis-Riel
-* École Lucien-Pagé
-* École Marguerite-De Lajemmerais
-* École Marie-Anne
-* École Marie-Anne
-* École Père-Marquette
-* École Pierre-Dupuy
-* École Robert-Gravel
+* École Honoré-Mercier (CSP)
+  * (37, 78)
+* ~~École internationale de Montréal (Westmount)~~
+* École Jeanne-Mance (Plateau)
+  * (29)
+* École Joseph-François-Perrault (St-Michel)
+  * (99)
+* École La Dauversière (Ahuntsic)
+  * **180**
+  * (164, 179)
+* École La Voie (CDNNDG)
+  * (160)
+* École Le Vitrail (Mile-Ex)
+  * (13)
+* École Louise-Trichet (Mercier)
+  * (189)
+* École Louis-Joseph-Papineau see Collège Reine-Marie (FEEP)
+* École Louis-Riel (Rosemont)
+  * **197**
+* ~~École Lucien-Pagé~~ Metro Jarry
+* ~~École Marguerite-De Lajemmerais~~ Metro L'Assomption
+* ~~École Marie-Anne~~ Metro Sauvé
+* École Père-Marquette (Rosemont)
+  * (25, 45, 197, 445)
+* École Pierre-Dupuy (Hochelaga)
+  * (10, 125)
+* École Robert-Gravel (Plateau)
+  * (55)
 * École Saint-Henri
-* École Saint-Luc
-* École Sophie-Barat
-* École Sophie-Barat, annexe
+  * 36? (contact, despite being right next to Metro Place-St-Henri)
+* École Saint-Luc - Prud'Homme (CDNNDG)
+  * (102, 138)
+* École Saint-Luc - CSL (CDNNDG)
+  * **103**
+* ~~École Sophie-Barat~~ Metro Henri-Bourassa
 
 ## CSMB
 
