@@ -113,8 +113,7 @@
   * **64, 121, 170**
   * (72, 128)
 * Laurier Macdonald High School (St-Leonard) 
-  * **141**
-  * **194**
+  * **141, 194**
 * Lester B. Pearson High School (Mtl-Nord) 
   * **49**
 * Marymount Academy (CDNNDG)
