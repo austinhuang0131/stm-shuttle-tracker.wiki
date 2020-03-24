@@ -3,13 +3,13 @@
 ## CSMB
 
 * Cavelier-De LaSalle (LaSalle)
-  * 106 (flag)
+  * **106**
 * Collège Saint-Louis (Lachine)
   * 191 (Has extended "jours d'école" no-stopping sign, no school bus flag)
 * Dalbé-Viau (Lachine)
   * (90, 110, 191, 491, 495)
 * des Sources (DDO)
-  * **208** (flag)
+  * **208**
 * Dorval-Jean-XXIII (Dorval)
   * (202)
 * ~~du Sas~~ (special needs)
@@ -17,11 +17,13 @@
   * (203)
 * Monseigneur-Richard (Verdun)
   * (12)
-  * 58 (flag)
-  * **108** (flag)
+  * **58**
+  * **108**
 * Mont-Royal (Mont-Royal)
-  * **92** (flag)
+  * **92**
 * Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro), ex. Riverdale (LBPSB)
+  * (205)
+  * (213)
 * Paul-Gérin-Lajoie-d'Outremont (Outremont)
   * 160 (less nearby)
 * Pierre-Laporte (Mont-Royal)
@@ -37,23 +39,40 @@
 * ~~F.A.C.E. SCHOOL~~ (Downtown)
 * James Lyng High School (Le Sud-Ouest)
   * 191 (GTFS-observed, short turn of regular route)
-* John F. Kennedy High School
-John Grant High School
-* LaurenHill Academy
-* Laurier Macdonald High School
-* Lester B. Pearson High School
-* Marymount Academy (CDNNDG) 
-* MIND High School
-* LINKS High School
-* Rosemount High School
-* Royal Vale School
-* Royal West Academy
+* John F. Kennedy High School (Villeray)
+  * (99)
+* John Grant High School (CSL) 
+  * 161 (but with triangle flag despite not being a terminus?)
+  * 162 (above)
+* LaurenHill Academy (St-Laurent) 
+  * **64**
+  * **121**
+  * **170**
+* Laurier Macdonald High SCHOOL (St-Leonard) 
+  * **141**
+  * **194**
+* Lester B. Pearson High School (Mtl-Nord) 
+  * **49**
+* Marymount Academy (CDNNDG)
+  * (66)
+* MIND High School (Plateau)
+  * (55)
+* LINKS High School (Papineau)
+  * (45, 121)
+* Rosemount High School (Rosemont)
+  * 18 w/ Collège de Rosemont (GTFS-observed)
+* Royal Vale School (CDNNDG)
+  * (103)
+* ~~Royal West Academy~~ (Gare Mtl-Ouest)
 
 ## LBPSB
 
 * Beaconsfield High School
-* Beurling Academy
-* Horizon High School
+  * (211) some distance away
+* Beurling Academy (Verdun)
+  * 112 w/ LCCHS? (GTFS-observed) but some distance away
+* Horizon High School (Pointe-Claire)
+  * (72, 204) some distance away
 * John Rennie High School
 * Lakeside Academy
 * Lasalle Community Comp. High School
