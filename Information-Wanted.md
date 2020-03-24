@@ -157,10 +157,6 @@ Collège d’Anjou
 11 000, rue Renaude Lapointe, Anjou (Québec) H1J 2V7
 
 VOIR LA FICHE DE L'ÉCOLE
-Collège de l’Ouest de l’Île Inc. / West Island College
-851 Rue Tecumseh, Dollard-des-Ormeaux (Québec) H9B 2L2
-
-VOIR LA FICHE DE L'ÉCOLE
 Collège de Montréal
 1931, rue Sherbrooke Ouest, Montréal (Québec) H3H 1E3
 
@@ -308,13 +304,19 @@ Villa Sainte-Marcelline
 ## QAIS
 
 * Alexander von Humboldt German International School (Baie d'Urfé)
-* Azrieli Schools Talmud Torah | Herzliah
-* Centennial Academy
+  * (211) far
+* ~~Azrieli Schools Talmud Torah | Herzliah~~ Snowdon metro
+* ~~Centennial Academy (CDNNDG)~~ Between 2 metros
 * Emmanuel Christian School (DDO)
+  * (201, 205, 470)
 * Hebrew Academy (CSL)
+  * (161)
 * JPPS-Bialik School (CSL)
-* Lower Canada College (CDNNDG)
+  * (162)
+* ~~Lower Canada College (CDNNDG)~~
 * Loyola High School (CDNNDG)
+  * 105? 
+  * (162)
 * ~~Miss Edgar's and Miss Cramp's School (Westmount)~~
 * ~~Montreal Oral School for the Deaf~~
 * Selwyn House School (Westmount)
@@ -325,4 +327,5 @@ Villa Sainte-Marcelline
 * Vanguard School (St-Laurent)
 * ~~Villa Maria High School~~
 * West Island College (DDO)
-* Kells Academy
+* Kells Academy (CDNNDG)
+  * (105) some distance away
