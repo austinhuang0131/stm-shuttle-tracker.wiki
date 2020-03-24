@@ -1,7 +1,8 @@
 ## CSDM
 
 * Académie De Roberval
-* Académie Dunton
+* Académie Dunton (Anjou)
+  * **18, 28**
 * École Chomedey-De Maisonneuve
 * École Édouard-Montpetit
 * École Eulalie-Durocher
@@ -64,6 +65,7 @@
 ## CSPI
 
 * Anjou
+  * (85)
 * Antoine-de-St-Exupéry
 * ~ Annexe
 * Calixa-Lavallée
@@ -84,9 +86,8 @@
   * 161 (but with triangle flag despite not being a terminus?)
   * 162 (above)
 * LaurenHill Academy (St-Laurent) 
-  * **64**
-  * **121**
-  * **170**
+  * **64, 121, 170**
+  * (72, 128)
 * Laurier Macdonald High School (St-Leonard) 
   * **141**
   * **194**
@@ -96,8 +97,7 @@
   * (66)
 * MIND High School (Plateau)
   * (55)
-* LINKS High School (Papineau)
-  * (45, 121)
+* LINKS High School (Ahuntsic) = Collège Regina Assumpta (FEEP)
 * Rosemount High School (Rosemont)
   * 18 w/ Collège de Rosemont (GTFS-observed)
 * Royal Vale School (CDNNDG)
@@ -133,173 +133,83 @@
 
 ## FEEP (excluding QAIS)
 
-Académie Michèle-Provost
-1517, avenue des Pins Ouest, Montréal (Québec) H3G 1B3
-
-VOIR LA FICHE DE L'ÉCOLE
-Centre académique Fournier (Préscolaire, primaire et secondaire)
-5919, boulevard Henri-Bourassa Ouest, St-Laurent (Québec) H4R 1B7
-
-VOIR LA FICHE DE L'ÉCOLE
-Centre d’intégration scolaire inc.
-6361, 6e avenue, Montréal (Québec) H1Y 1R6
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Beaubois
-4901, rue du Collège - Beaubois, Pierrefonds (Québec) H8Y 3T4
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Charlemagne
-5000, rue Pilon, Pierrefonds (Québec) H9K 1G4
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège d’Anjou
-11 000, rue Renaude Lapointe, Anjou (Québec) H1J 2V7
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège de Montréal
-1931, rue Sherbrooke Ouest, Montréal (Québec) H3H 1E3
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Français Annexe Secondaire Montréal
-185, avenue Fairmount Ouest, Montréal (Québec) H2T 2M6
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège international Marie de France
-4635, chemin Queen Mary, Montréal (Québec) H3W 1W3
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Jean-de-Brébeuf
-3200, chemin de la Côte-Sainte-Catherine Montréal (Québec) H3T 1C1
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Jean-Eudes
-3535, boulevard Rosemont, Montréal (Québec) H1X 1K7
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Mont-Royal
-2165, rue Baldwin, Montréal (Québec) H1L 5A7
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Mont-Saint-Louis
-1700, boul. Henri-Bourassa Est, Montréal (Québec) H2C 1J3
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Notre-Dame
-3791,chemin Queen Mary, Montréal (Québec) H3V 1A8
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Pasteur
-12345, avenue de la Miséricorde, Montréal (Québec) H4J 2E8
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Regina Assumpta
-1750, rue Sauriol E, Montréal (Québec) H2C 1X4
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Reine-Marie
-9300, boulevard Saint-Michel Montréal (Québec) H1Z 3H1
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Sainte-Anne
-1250, boulevard Saint-Joseph, Lachine (Québec) H8S 2M8
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Sainte-Marcelline
-9155, boulevard Gouin Ouest, Montréal (Québec) H4K 1C3
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège St-Jean-Vianney
-12630, boulevard Gouin Est, Montréal (Québec) H1C 1B9
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Stanislas
-780, boulevard Dollard, Montréal (Québec) H2V 3G5
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège supérieur de Montréal (CSM)
-800, boulevard de Maisonneuve E, Montréal (Québec) H2L 4L8
-
-VOIR LA FICHE DE L'ÉCOLE
-Collège Ville-Marie
-2850, rue Sherbrooke E, Montréal (Québec) H2K 1H3
-
-VOIR LA FICHE DE L'ÉCOLE
-École À Pas de Géant / Giant Steps School
-5460, avenue Connaught, Montréal (Québec) H4V 1X7
-
-VOIR LA FICHE DE L'ÉCOLE
-École Al-Houda
-7085, chemin de la Côte-des-Neiges, Montréal (Québec) H3R 2M1
-
-VOIR LA FICHE DE L'ÉCOLE
-École Alex Manoogian
-755, rue Manoogian, Saint-Laurent (Québec) H4N 1Z5
-
-VOIR LA FICHE DE L'ÉCOLE
-École arménienne Sourp Hagop
-3400, rue Nadon, Montréal (Québec) H4J 1P6
-
-VOIR LA FICHE DE L'ÉCOLE
-École JMC (Jeunes musulmans canadiens)
-2205, rue de l'Église, Saint-Laurent (Québec) H4M 1G5
-
-VOIR LA FICHE DE L'ÉCOLE
-École Le Savoir
-11950, boulevard Gouin O, Pierrefonds (Québec) H8Z 1V6
-
-VOIR LA FICHE DE L'ÉCOLE
-École Le Sommet – Summit School
-VOIR LA FICHE DE L'ÉCOLE
-École Lucien-Guilbault
-3165, rue de Louvain Est, Montréal (Québec) H1Z 1J7
-
-VOIR LA FICHE DE L'ÉCOLE
-École Maïmonide
-1900 Rue Bourdon, Saint-Laurent, QC, Canada
-
-VOIR LA FICHE DE L'ÉCOLE
-École Marie-Clarac (Secondaire)
-3641, boulevard Gouin Est, Montréal-Nord (Québec) H1H 5L8
-
-VOIR LA FICHE DE L'ÉCOLE
-École nationale de cirque
-8181 2e Avenue, Montréal, Québec H1Z 4N9, Canada
-
-VOIR LA FICHE DE L'ÉCOLE
-École Peter Hall Inc., Campus Côte-Vertu
-840, boul. de la Côte-Vertu, St-Laurent (Québec) H4L 1Y4
-
-VOIR LA FICHE DE L'ÉCOLE
-École Peter Hall Inc., Campus Ouimet
-1455, rue Rochon St-Laurent (Québec) H4L 1W1
-
-VOIR LA FICHE DE L'ÉCOLE
-École secondaire Duval inc.
-260, boulevard Henri-Bourassa Est, Montréal (Québec) H3L 1B8
-
-VOIR LA FICHE DE L'ÉCOLE
-École Socrates-Démosthène, campus Socrates II
-5757, avenue Wilderton, Montréal (Québec) H3S 2K8
-
-VOIR LA FICHE DE L'ÉCOLE
-École Yaldei
-5170, avenue Van Horne, Montréal (Québec) H3W 1J6
-
-VOIR LA FICHE DE L'ÉCOLE
-Édu2
-5800 Boulevard Saint-Laurent, Montréal, Québec H2T 1T3, Canada
-
-VOIR LA FICHE DE L'ÉCOLE
-Les Écoles musulmanes de Montréal (Secondaire)
-2255, boul Cavendish, Montréal (Québec) H4B 2L7
-
-VOIR LA FICHE DE L'ÉCOLE
-Pensionnat du Saint-Nom-de-Marie
-628, chemin de la Côte-Sainte-Catherine Outremont (Québec) H2V 2C5
-
-Villa Sainte-Marcelline
-815, avenue Upper Belmont, Westmount (Québec) H3Y 1K5, Canada
+* ~~Académie Michèle-Provost~~ (Downtown)
+* Centre académique Fournier
+  * (171, 215)
+* ~~Centre d’intégration scolaire inc.~~ special needs
+* Collège Beaubois
+  * 68, 207 see [here](https://collegebeaubois.qc.ca/services/transport/)
+* Collège Charlemagne
+  * 68 (contact)
+* Collège d’Anjou
+  * **39, 69**
+* Collège de Montréal
+  * 168 see [here](https://college-montreal.qc.ca/wp-content/uploads/2019/02/Aide-memoire-pour-la-rentr%C3%A9e-2019-2020_fev.pdf) (no flag)
+* Collège Français Annexe Secondaire Montréal (Plateau)
+  * **46**
+  * 51? (contact)
+* Collège international Marie de France / Collège Notre-Dame (CDNNDG)
+  * (51, 166)
+* ~~Collège Jean-de-Brébeuf~~ Metro UdeM
+* Collège Jean-Eudes
+  * (197)
+* Collège Mont-Royal
+  * **185** (Small "École" flag, streetview spots the shuttle)
+* Collège Mont-Saint-Louis (Ahuntsic)
+  * **69**
+* Collège Pasteur (Cartierville)
+  * (69)
+* Collège Regina Assumpta (Ahuntsic)
+  * 121 (GTFS-observed, confirmed exist but details unknown)
+  * (45)
+* Collège Sainte-Anne (Lachine)
+  * Empty "École" flag
+  * From [site](http://secondaire.sainteanne.ca/wp-content/uploads/2015/12/STM_secondaire_horaire_autobus_speciaux_2018-2019.pdf): **110, 191, 195, 211, 411**
+* Collège Sainte-Marcelline (Cartierville)
+  * (68, 468)
+* Collège St-Jean-Vianney (PAT) has a dedicated bus loop
+  * **86, 187, 189** see [here](https://www.csjv.ca/fr/transport-secondaire)
+  * 49 (flag exists in 2009 but number erased in 2019 leaving empty flag, still on website)
+  * 186 (no flag, on website)
+  * (183)
+* ~~Collège Stanislas~~ (Outremont) Metro
+* ~~Collège supérieur de Montréal~~ office building
+* Collège Ville-Marie (Hochelaga)
+  * (24, 25, 89, 185)
+* ~~École À Pas de Géant / Giant Steps School~~ too small
+* École Al-Houda (Mont-Royal)
+  * (165, 465)
+* École Alex Manoogian (St-Laurent)
+  * (124, 128) some distance away
+* École arménienne Sourp Hagop (Cartierville)
+  * (164)
+* École JMC (St-Laurent)
+  * (128)
+* École Le Savoir (Pierrefonds)
+  * (68, 208, 209, 407, 468) some distance away
+* École Le Sommet - Decelles (St-Laurent)
+  * See LaurenHill (EMSB)
+  * + (16)
+* École Le Sommet – Deguire (St-Laurent)
+  * (64, 126, 128)
+* Collège Reine-Marie / École Lucien-Guilbault (Ahuntsic)
+  * (41, 67, 467)
+* École Maïmonide - Bourdon (St-Laurent)
+  * (202)
+* École Maïmonide - Parkhaven (CSL)
+  * (162)
+* École Marie-Clarac (Mtl-Nord)
+  * (43)
+* ~~École nationale de cirque (Villeray)~~ (94) terminus
+* ~~École Peter Hall Inc., Campus Côte-Vertu~~ C-V Metro
+* ~~École Peter Hall Inc., Campus Ouimet~~ C-V Metro
+* ~~École secondaire Duval inc.~~ too small
+* ~~École Socrates-Démosthène, campus Socrates II~~ E-M Metro
+* École Yaldei (CDNNDG)
+  * (161)
+* ~~Les Écoles musulmanes de Montréal (CDNNDG)~~ too small
+* ~~Pensionnat du Saint-Nom-de-Marie (Outremont)~~ E-M Metro
+* ~~Villa Sainte-Marcelline (Westmount)~~ impossible to bus
 
 ## QAIS
 
@@ -313,19 +223,20 @@ Villa Sainte-Marcelline
   * (161)
 * JPPS-Bialik School (CSL)
   * (162)
-* ~~Lower Canada College (CDNNDG)~~
+* ~~Lower Canada College (CDNNDG)~~ confirmed from contacts
 * Loyola High School (CDNNDG)
   * 105? 
   * (162)
-* ~~Miss Edgar's and Miss Cramp's School (Westmount)~~
+* ~~Miss Edgar's and Miss Cramp's School (Westmount)~~ rich area
 * ~~Montreal Oral School for the Deaf~~
-* ~~Selwyn House School (Westmount)~~
-* ~~St. George's School of Montreal (Westmount - Montreal)~~
-* ~~The Sacred Heart School of Montreal (Downtown)~~
-* ~~The Study (Westmount)~~
-* ~~Trafalgar School for Girls (Downtown)~~
+* ~~Selwyn House School (Westmount)~~ rich area
+* ~~St. George's School of Montreal (Westmount - Montreal)~~ rich area
+* ~~The Sacred Heart School of Montreal~~ (Downtown)
+* ~~The Study (Westmount)~~ rich area
+* ~~Trafalgar School for Girls~~ (Downtown)
 * Vanguard School (St-Laurent)
-* ~~Villa Maria High School~~
+* ~~Villa Maria High School~~ V-M metro
 * West Island College (DDO)
+  * (208)
 * Kells Academy (CDNNDG)
   * (105) some distance away
