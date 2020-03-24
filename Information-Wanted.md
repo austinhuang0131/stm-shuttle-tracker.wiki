@@ -9,7 +9,7 @@
 * ~~École FACE~~ (Downtown)
 * École Georges-Vanier
 * École Honoré-Mercier
-* École internationale de Montréal
+* ~~École internationale de Montréal~~
 * École Jeanne-Mance
 * École Joseph-François-Perrault
 * École La Dauversière
@@ -319,7 +319,7 @@ Villa Sainte-Marcelline
   * (162)
 * ~~Miss Edgar's and Miss Cramp's School (Westmount)~~
 * ~~Montreal Oral School for the Deaf~~
-* Selwyn House School (Westmount)
+* ~~Selwyn House School (Westmount)~~
 * ~~St. George's School of Montreal (Westmount - Montreal)~~
 * ~~The Sacred Heart School of Montreal (Downtown)~~
 * ~~The Study (Westmount)~~
