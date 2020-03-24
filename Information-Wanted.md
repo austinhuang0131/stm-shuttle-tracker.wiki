@@ -2,20 +2,28 @@
 All high schools.
 
 * Cavelier-De LaSalle (LaSalle)
+  * 106 (flag)
 * Collège Saint-Louis (Lachine)
+  * 191 (Has extended "jours d'école" no-stopping sign, no school bus flag)
 * Dalbé-Viau (Lachine)
+  * Many regular buses
 * des Sources (DDO)
+  * **208** (flag)
 * Dorval-Jean-XXIII (Dorval)
-* du Sas (Outremont)
+  * (202)
+* ~~du Sas~~ (special needs school probably doesn't have shuttle buses)
 * Félix-Leclerc (Pointe-Claire)
+  * (203)
 * Monseigneur-Richard (Verdun)
-  * 58
-  * **108**
+  * (12)
+  * 58 (flag)
+  * **108** (flag)
 * Mont-Royal (Mont-Royal)
+  * **92** (flag)
 * Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro)
 * Paul-Gérin-Lajoie-d'Outremont | Zone grise (Outremont)
 * Pierre-Laporte (Mont-Royal)
-  * 119
-  * **121**
+  * 119 (flag without "école" but with extended "jours d'école" no-stopping sign)
+  * **121** (flag without "école" but location is off-route)
 * Saint-Georges (Senneville)
 * Saint-Laurent | Zone grise (Saint-Laurent)
