@@ -11,7 +11,7 @@
 
 * Académie De Roberval / École Georges-Vanier (Villeray)
   * (13, 193)
-* Académie Dunton (Anjou)
+* Académie Dunton (Anjou) fake stop 60360
   * **18, 28**
 * École Chomedey-De Maisonneuve
   * (125)
@@ -20,11 +20,13 @@
 * ~~École Eulalie-Durocher (Hochelaga)~~ Metro Pie-IX
   * (85)
 * École Évangéline (Ahuntsic)
-  * (179, 180)
+  * (179)
+  * *180* stop 50242
 * ~~École FACE~~ (Downtown)
 * École Honoré-Mercier (CSP)
   * (37, 78)
-* ~~École internationale de Montréal (Westmount)~~
+* École internationale de Montréal (Westmount)
+  * *104* stop 56279
 * École Jeanne-Mance (Plateau)
   * (29)
 * École Joseph-François-Perrault (St-Michel)
@@ -41,7 +43,8 @@
 * École Louis-Joseph-Papineau see Collège Reine-Marie (FEEP)
 * École Louis-Riel (Rosemont)
   * **197**
-* ~~École Lucien-Pagé~~ Metro Jarry
+* École Lucien-Pagé
+  * *55* fake stop 60348
 * ~~École Marguerite-De Lajemmerais~~ Metro L'Assomption
 * ~~École Marie-Anne~~ Metro Sauvé
 * École Père-Marquette (Rosemont)
@@ -55,8 +58,11 @@
 * École Saint-Luc - Prud'Homme (CDNNDG)
   * (102, 138)
 * École Saint-Luc - CSL (CDNNDG)
-  * **103**
+  * ***103*** stop 56414
 * ~~École Sophie-Barat~~ Metro Henri-Bourassa
+
+* Centre Saint-Paul (Le Sud-Ouest)
+  * *191* stop 51874
 
 ## CSMB
 
@@ -75,24 +81,26 @@
 * Monseigneur-Richard (Verdun)
   * (12)
   * ***58*, 108**
-* Mont-Royal (Mont-Royal)
+* Mont-Royal (Mont-Royal) fake stop 59259
   * **92**
 * Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro), ex. Riverdale (LBPSB)
   * (205, 213)
-* Paul-Gérin-Lajoie-d'Outremont (Outremont)
-  * (160) (less nearby)
+* Paul-Gérin-Lajoie-d'Outremont (Outremont) fake stop 61362
+  * *160*
 * Pierre-Laporte (Mont-Royal)
-  * ***119*, 121, 179** (small "École")
+  * ***119*, *121*, 179** (small "École"; northbound fake stop 61706; 119E southbound stop 56083)
 * ~~Saint-Georges (Senneville)~~ doubt if 212E possible
-* ~~Saint-Laurent (Saint-Laurent)~~ Bus 126 is dedicated
+* Saint-Laurent (Saint-Laurent)
+  * (126) regular us as school
+  * *171* fake stop 60374
 
 * CEA LaSalle - Clément
   * **106** (fake stop 61615?)
 
 ## CSPI
 
-* Anjou
-  * (85)
+* Anjou, stop 54675
+  * *85*
 * Antoine-de-St-Exupéry (St-Leonard)
   * (192)
   * Has extended no-stopping flag
@@ -101,10 +109,10 @@
 * Daniel-Johnson (PAT)
   * (86, 187)
 * Henri-Bourassa (Mtl-Nord)
-  * (49, 69)
-  * Has empty "École" flag
+  * (49), *69*
+  * Has empty "École" flag, stop 55232
 * Jean-Grou (RDP)
-  * **48, 49**
+  * **48, 49** fake stop 54324
   * (81) terminus
 * de la Pointe-Aux-Trembles, has bus loop
   * **86, 187, 189**
@@ -120,7 +128,7 @@
 
 * ~~F.A.C.E. SCHOOL~~ (Downtown)
 * James Lyng High School (Le Sud-Ouest)
-  * *191*
+  * *191* stop 51775
 * John F. Kennedy High School (Villeray)
   * (99)
 * John Grant High School (CSL) 
@@ -130,7 +138,7 @@
   * (72, 128)
 * Laurier Macdonald High School / John Paul I (St-Leonard) 
   * **141, 194**
-  * *449*
+  * *136* stop 54945
 * Lester B. Pearson High School (Mtl-Nord) 
   * **49**
 * Marymount Academy (CDNNDG)
@@ -147,7 +155,8 @@
 * Vincent Massey Collegiate (Rosemont)
   * (197)
 * Westmount High School
-  * (63, 90)
+  * *90* stop 56288
+  * (63* )
 
 ## LBPSB
 
@@ -160,17 +169,17 @@
 * John Rennie High School (Pointe-Claire) 
   * (201, 202, 203, 485)
 * Lakeside Academy (Lachine)
-  * *195*
+  * *195* stop 57139
   * (196, 495, 496) some distance away
 * Lasalle Community Comp. High School
   * 109, 123 (ID-less flags, "Mon-Fri" no-stopping flags)
-  * *112*
+  * *112* (uses nearby 56991)
   * (110)
 * Lindsay Place High School (Pointe-Claire)
   * (204)
 * ~~Macdonald High School~~ probably served by John Abbott 419
 * Pierrefonds Community H.S.
-  * **68** (small "École", contact)
+  * **68** (small "École", contact) stop 58140
   * 205 (contact)
   * (201)
 * St. Thomas High School = Félix-Leclerc (CSMB) (Pointe-Claire)
@@ -182,12 +191,12 @@
 * Centre académique Fournier
   * (171, 215)
 * ~~Centre d’intégration scolaire inc.~~ special needs
-* Collège Beaubois
+* Collège Beaubois, stop 60287 (Pierrefonds)
   * 68, 207 see [here](https://collegebeaubois.qc.ca/services/transport/)
 * Collège Charlemagne
   * 68 (contact)
 * Collège d’Anjou
-  * **39, 69**
+  * **39, 69** fake stop 61758
 * Collège de Montréal (Downtown)
   * ***168*** see [here](https://college-montreal.qc.ca/wp-content/uploads/2019/02/Aide-memoire-pour-la-rentr%C3%A9e-2019-2020_fev.pdf) (no flag)
 * Collège Français Annexe Secondaire Montréal (Plateau)
@@ -196,8 +205,8 @@
 * Collège international Marie de France / Collège Notre-Dame (CDNNDG)
   * (51, 166)
 * ~~Collège Jean-de-Brébeuf~~ Metro UdeM
-* Collège Jean-Eudes
-  * (197)
+* Collège Jean-Eudes (Rosemont) stop 52175
+  * *197*
 * Collège Mont-Royal
   * **185** (Small "École" flag, streetview spots the shuttle)
 * Collège Mont-Saint-Louis (Ahuntsic)
@@ -207,14 +216,14 @@
 * Collège Regina Assumpta (Ahuntsic)
   * *121* (+ contact)
   * (45)
-* Collège Sainte-Anne (Lachine)
+* Collège Sainte-Anne (Lachine) fake stop 57539
   * Empty "École" flag
   * From [site](http://secondaire.sainteanne.ca/wp-content/uploads/2015/12/STM_secondaire_horaire_autobus_speciaux_2018-2019.pdf): **110, 191, 195, 211, 411**
 * Collège Sainte-Marcelline (Cartierville)
   * (68, 468)
-* Collège St-Jean-Vianney (PAT) has a dedicated bus loop
+* Collège St-Jean-Vianney (PAT) has a dedicated bus loop, stop 53914
   * **86, 187, 189** see [here](https://www.csjv.ca/fr/transport-secondaire)
-  * 49 (flag exists in 2009 but number erased in 2019 leaving empty flag, still on website)
+  * *49* (flag exists in 2009 but number erased in 2019 leaving empty flag, still on website) fake stop 53133
   * 186 (no flag, on website)
   * (183)
 * ~~Collège Stanislas~~ (Outremont) Metro
@@ -269,7 +278,7 @@
   * (162)
 * ~~Lower Canada College (CDNNDG)~~ contact
 * Loyola High School (CDNNDG)
-  * 105? 
+  * 105? stop 50831?
   * (162)
 * ~~Miss Edgar's and Miss Cramp's School (Westmount)~~ rich area
 * ~~Montreal Oral School for the Deaf~~
@@ -285,6 +294,10 @@
   * (208)
 * Kells Academy (CDNNDG)
   * (105) some distance away
+
+## Other
+* College Prep (Mtl-Ouest) stop 50723
+  * *162*
 
 ## Exists on GTFS but cannot find school
 *104, 131*
