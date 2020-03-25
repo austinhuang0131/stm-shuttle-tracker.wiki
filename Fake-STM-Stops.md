@@ -12,7 +12,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |60354|179E|Evangeline (CSDM)?|Ahuntsic|50243?|
 |60360|28E|Dunton (CSDM)|Anjou|50109|
 |60374|171E|Saint-Laurent (CSDM)|St-Laurent|59532|
-|61341|105E (East)|Kells Academy (QAIS)?|NDG|None?|
+|61341|105E (East)|Greaves Adventist® Academy (Other)|NDG|(51166)|
 |61362|160E (West)|Paul-Gérin-Lajoie-d'Outremont (CSMB)?|Outremont|None?|
 |61365|186E|Polyvalente PAT (CSPI)|PAT|53981|
 |61378|411E|Collegial Sainte-Anne (FEEP)|Lachine|(57238)|
