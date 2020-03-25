@@ -60,7 +60,7 @@
 * École Saint-Luc - CSL (CDNNDG)
   * ***103*** stop 56414
 * ~~École Sophie-Barat~~ Metro Henri-Bourassa
-
+---
 * Centre Saint-Paul (Le Sud-Ouest)
   * *191* stop 51874
 
@@ -93,7 +93,7 @@
 * Saint-Laurent (Saint-Laurent)
   * (126) regular us as school
   * *171* fake stop 60374
-
+---
 * CEA LaSalle - Clément
   * **106** (fake stop 61615?)
 
@@ -120,7 +120,7 @@
   * *85* (uses real stop 53981)
 * La Relance / Centre Ferland (Mtl-Nord)
   * (140)
-
+---
 * Amos (???)
   * *43*
 
