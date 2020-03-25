@@ -121,7 +121,7 @@
 * La Relance / Centre Ferland (Mtl-Nord)
   * (140)
 ---
-* Amos (???)
+* Amos, vocational? (Anjou)
   * *43*
 
 ## EMSB
@@ -156,7 +156,7 @@
   * (197)
 * Westmount High School
   * *90* stop 56288
-  * (63* )
+  * (63)
 
 ## LBPSB
 
