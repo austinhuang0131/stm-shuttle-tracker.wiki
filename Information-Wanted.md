@@ -75,7 +75,7 @@
 * des Sources (DDO)
   * **208**
 * Dorval-Jean-XXIII (Dorval)
-  * (202)
+  * *202* stop 57529
 * Félix-Leclerc (Pointe-Claire)
   * (203)
 * Monseigneur-Richard (Verdun)
@@ -109,8 +109,8 @@
 * Daniel-Johnson (PAT)
   * (86, 187)
 * Henri-Bourassa (Mtl-Nord)
-  * (49), *69*
-  * Has empty "École" flag, stop 55232
+  * *49, 69*
+  * Has empty "École" flag, westbound stop 55232, eastbound stop 55227
 * Jean-Grou (RDP)
   * **48, 49** fake stop 54324
   * (81) terminus
@@ -247,6 +247,7 @@
   * (64, 126, 128)
 * Collège Reine-Marie / École Lucien-Guilbault (Ahuntsic)
   * (41, 67, 467)
+  * *139* stop 50932
 * École Maïmonide - Bourdon (St-Laurent)
   * (202)
 * École Maïmonide - Parkhaven (CSL)
