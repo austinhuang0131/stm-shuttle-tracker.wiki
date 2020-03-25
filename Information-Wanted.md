@@ -54,8 +54,10 @@
   * (55)
 * École Saint-Henri
   * 36? (contact, despite being right next to Metro Place-St-Henri)
-* École Saint-Luc - Prud'Homme (CDNNDG)
+* École Saint-Luc - Annexe 1 (CDNNDG)
   * (102, 138)
+* École Saint-Luc - Annexe 2 (CDNNDG) near Loyola
+  * *103* stop 50717
 * École Saint-Luc - CSL (CDNNDG)
   * ***103*** stop 56414
 * ~~École Sophie-Barat~~ Metro Henri-Bourassa
