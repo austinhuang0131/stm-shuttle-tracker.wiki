@@ -202,7 +202,7 @@
   * ***168*** see [here](https://college-montreal.qc.ca/wp-content/uploads/2019/02/Aide-memoire-pour-la-rentr%C3%A9e-2019-2020_fev.pdf) (no flag)
 * Collège Français Annexe Secondaire Montréal (Plateau)
   * **46**
-  * 51? (contact)
+  * *51* (contact)
 * Collège international Marie de France / Collège Notre-Dame (CDNNDG)
   * (51, 166)
 * ~~Collège Jean-de-Brébeuf~~ Metro UdeM
