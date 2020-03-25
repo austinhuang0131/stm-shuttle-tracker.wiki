@@ -5,7 +5,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 | ID | Route |School | Area | Real ID |
 |----|-------|-------|------|---------|
 |53133|49E (West)|???|RDP?|???|
-|54324|49E|Jean-Grou (CSPI)|RDP|60900|
+|54324|48E, 49E|Jean-Grou (CSPI)|RDP|60900|
 |56682|58E, 108E|Mgr-Richard (CSMB)|Verdun|61570|
 |59259|92E|Mont-Royal (CSMB)|Mont-Royal|None|
 |60348|55E|Lucien-Pagé (CSDM)|Parc-Ex|50935|
