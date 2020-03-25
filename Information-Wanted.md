@@ -295,9 +295,11 @@
 * Kells Academy (CDNNDG)
   * (105) some distance away
 
-## Other
+## Other private
 * College Prep (Mtl-Ouest) stop 50723
   * *162*
+* Greaves Adventist® Academy (CDNNDG), fake stop 61341
+  * *105* see [here](https://www.greavesadventistacademy.com/classes/student-handbook)
 
 ## Exists on GTFS but cannot find school
 *104, 131*
