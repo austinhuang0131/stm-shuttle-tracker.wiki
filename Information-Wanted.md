@@ -8,7 +8,6 @@
 * Only high schools are considered
 
 ## CSDM
-
 * Académie De Roberval / École Georges-Vanier (Villeray)
   * (13, 193)
 * Académie Dunton (Anjou) fake stop 60360
@@ -65,7 +64,6 @@
   * *191* stop 51874
 
 ## CSMB
-
 * Cavelier-De LaSalle (LaSalle)
   * ***106*** (uses nearby 56801)
 * Collège Saint-Louis (Lachine)
@@ -80,7 +78,7 @@
   * (203)
 * Monseigneur-Richard (Verdun)
   * (12)
-  * ***58*, 108**
+  * ***58*, 108**, *61* fake stop 56682
 * Mont-Royal (Mont-Royal) fake stop 59259
   * **92**
 * Nouvelle école secondaire Pierrefonds (Pierrefonds / Roxboro), ex. Riverdale (LBPSB)
@@ -159,7 +157,6 @@
   * (63)
 
 ## LBPSB
-
 * Beaconsfield High School
   * (211) some distance away
 * Beurling Academy (Verdun)
@@ -184,9 +181,11 @@
   * (201)
 * St. Thomas High School = Félix-Leclerc (CSMB) (Pointe-Claire)
 * ~~Westwood High School~~ off-island
+---
+* PACC (LaSalle)
+  * *112* stop 56959
 
 ## FEEP (excluding QAIS)
-
 * ~~Académie Michèle-Provost~~ (Downtown)
 * Centre académique Fournier
   * (171, 215)
@@ -216,7 +215,7 @@
 * Collège Regina Assumpta (Ahuntsic)
   * *121* (+ contact)
   * (45)
-* Collège Sainte-Anne (Lachine) fake stop 57539
+* Collège Sainte-Anne (Lachine) departs from fake stop 57539, arrives at real stop 57238
   * Empty "École" flag
   * From [site](http://secondaire.sainteanne.ca/wp-content/uploads/2015/12/STM_secondaire_horaire_autobus_speciaux_2018-2019.pdf): **110, 191, 195, 211, 411**
 * Collège Sainte-Marcelline (Cartierville)
@@ -266,7 +265,6 @@
 * ~~Villa Sainte-Marcelline (Westmount)~~ impossible to bus
 
 ## QAIS
-
 * Alexander von Humboldt German International School (Baie d'Urfé)
   * (211) far
 * ~~Azrieli Schools Talmud Torah | Herzliah~~ Snowdon metro
