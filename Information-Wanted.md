@@ -303,4 +303,4 @@
   * *105* see [here](https://www.greavesadventistacademy.com/classes/student-handbook)
 
 ## Exists on GTFS but cannot find school
-*104, 131*
+*131*
