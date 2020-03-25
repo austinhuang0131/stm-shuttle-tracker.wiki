@@ -16,7 +16,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61362|160E (West)|Paul-Gérin-Lajoie-d'Outremont (CSMB)?|Outremont|None?|
 |61365|186E|Polyvalente PAT (CSPI)|PAT|53981|
 |61378|411E|Collegial Sainte-Anne (FEEP)|Lachine|(57238)|
-|61615|106E|CEA LaSalle - Clément (CSMB)|LaSalle|56784|
+|61615|106E|CEA LaSalle - Clément (CSMB)?|LaSalle|56784?|
 |61706|119E, 121E|Pierre-Laporte (CSMB)|Mont-Royal|56089|
 |61758|69E|Collège d'Anjou (FEEP)|Anjou|(54680)|
 |61837|69E (West)|???|???|???|
