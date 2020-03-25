@@ -179,7 +179,7 @@
   * (204)
 * ~~Macdonald High School~~ probably served by John Abbott 419
 * Pierrefonds Community H.S.
-  * **68** (small "École", contact) stop 58140
+  * ***68*** (small "École", contact) stop 58140
   * 205 (contact)
   * (201)
 * St. Thomas High School = Félix-Leclerc (CSMB) (Pointe-Claire)
@@ -192,11 +192,11 @@
   * (171, 215)
 * ~~Centre d’intégration scolaire inc.~~ special needs
 * Collège Beaubois, stop 60287 (Pierrefonds)
-  * 68, 207 see [here](https://collegebeaubois.qc.ca/services/transport/)
+  * *68, 207* see [here](https://collegebeaubois.qc.ca/services/transport/)
 * Collège Charlemagne
   * 68 (contact)
 * Collège d’Anjou
-  * **39, 69** fake stop 61758
+  * **39, *69*** fake stop 61758
 * Collège de Montréal (Downtown)
   * ***168*** see [here](https://college-montreal.qc.ca/wp-content/uploads/2019/02/Aide-memoire-pour-la-rentr%C3%A9e-2019-2020_fev.pdf) (no flag)
 * Collège Français Annexe Secondaire Montréal (Plateau)
@@ -223,7 +223,7 @@
   * (68, 468)
 * Collège St-Jean-Vianney (PAT) has a dedicated bus loop, stop 53914
   * **86, 187, 189** see [here](https://www.csjv.ca/fr/transport-secondaire)
-  * *49* (flag exists in 2009 but number erased in 2019 leaving empty flag, still on website) fake stop 53133
+  * *49* (flag exists in 2009 but number erased in 2019 leaving empty flag, still on website)
   * 186 (no flag, on website)
   * (183)
 * ~~Collège Stanislas~~ (Outremont) Metro
