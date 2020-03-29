@@ -6,7 +6,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |----|-------|-------|------|---------|
 |53133|49E (West)|???|RDP?|???|
 |54036*|187E|Daniel-Johnson (CSPI)|PAT|53589|
-|54265*|49E|Collège Saint-Jean-Vianney|RDP|53914|
+|54265*|49E|?|RDP|?|
 |54324|48E, 49E|Jean-Grou (CSPI)|RDP|60900|
 |56682|58E, 61E, 108E|Mgr-Richard (CSMB)|Verdun|61570|
 |59259|92E|Mont-Royal (CSMB)|Mont-Royal|None|
@@ -18,7 +18,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |60365*|51E|Collège Français|Plateau|53848?|
 |60374|171E|Saint-Laurent (CSDM)|St-Laurent|59532|
 |61341|105E (East)|Greaves Adventist® Academy (Other)|NDG|(51166)|
-|61351*|103E|Saint-Luc - CSL (CSDM)|CDNNDG|56414|
+|61351*|51E, 103E|Saint-Luc - CSL (CSDM)|CDNNDG|56414|
 |61352*|49E|Lester B. Pearson (EMSB)?|Mtl-Nord|None|
 |61362|160E (West)|Paul-Gérin-Lajoie-d'Outremont (CSMB)?|Outremont|None?|
 |61363*|186E|?|Mtl-Est|54419|
