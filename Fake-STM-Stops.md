@@ -12,7 +12,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |59259|92E|Mont-Royal (CSMB)|Mont-Royal|None|
 |60348|55E|Lucien-Pagé (CSDM)|Parc-Ex|50935|
 |60354|179E|Evangeline (CSDM)?|Ahuntsic|50243?|
-|60358*|Édouard-Montpetit (CSDM)|Hochelaga|53273?|
+|60358*|32E|Édouard-Montpetit (CSDM)|Hochelaga|53273?|
 |60360|28E|Dunton (CSDM)|Anjou|50109|
 |60361|119E (S)|Pierre-Laporte (CSMB)?|Mont-Royal|56083?|
 |60365|51E|**Near** Collège Français (FEEP)|Plateau|53848?|
