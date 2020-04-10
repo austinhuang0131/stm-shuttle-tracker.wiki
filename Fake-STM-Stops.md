@@ -15,7 +15,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |60358*|Édouard-Montpetit (CSDM)|Hochelaga|53273?|
 |60360|28E|Dunton (CSDM)|Anjou|50109|
 |60361|119E (S)|Pierre-Laporte (CSMB)?|Mont-Royal|56083?|
-|60365*|51E|Collège Français|Plateau|53848?|
+|60365|51E|**Near** Collège Français (FEEP)|Plateau|53848?|
 |60374|171E|Saint-Laurent (CSDM)|St-Laurent|59532|
 |61341|105E (East)|Greaves Adventist® Academy (Other)|NDG|(51166)|
 |61351*|51E, 103E|Saint-Luc - CSL (CSDM)|CDNNDG|56414|
@@ -25,7 +25,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61365|186E|Polyvalente PAT (CSPI)|PAT|53981|
 |61378|411E|Collegial Sainte-Anne (FEEP)|Lachine|57238|
 |61535*|49E|?|RDP|?|
-|61597*|185E|Collège Mont-Royal|RDP|None|
+|61597*|185E|Collège Mont-Royal (FEEP)|RDP|None|
 |61615|106E|CEA LaSalle - Clément (CSMB)?|LaSalle|56784?|
 |61706|119E (N), 121E|Pierre-Laporte (CSMB)|Mont-Royal|56089|
 |61758|69E|Collège d'Anjou (FEEP)|Anjou|(54680)|
