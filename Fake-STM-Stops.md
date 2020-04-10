@@ -4,7 +4,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 
 | ID | Route |School | Area | Real ID |
 |----|-------|-------|------|---------|
-|53133|49E (West)|???|RDP?|???|
+|53133|49E (West)|?|RDP?|?|
 |54036*|187E|Daniel-Johnson (CSPI)|PAT|53589|
 |54265*|49E|?|RDP|?|
 |54324|48E, 49E|Jean-Grou (CSPI)|RDP|60900|
@@ -29,8 +29,8 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61615|106E|CEA LaSalle - Clément (CSMB)?|LaSalle|56784?|
 |61706|119E (N), 121E|Pierre-Laporte (CSMB)|Mont-Royal|56089|
 |61758|69E|Collège d'Anjou (FEEP)|Anjou|(54680)|
-|61837|69E (West)|Collège Mont-Saint-Louis (FEEP)?|Ahuntsic|53805?|
-|61841*|121E|O'Brien/Poirier|St-Laurent|None|
+|61837|69E (West)|?|Ahuntsic|?|
+|61841|121E|O'Brien/Poirier|St-Laurent|None|
 |61842*|121E|Côte-Vertu/Dutrisac|St-Laurent|55688|
 |61843*|121E|Côte-Vertu/Montpellier|St-Laurent|55712|
 |61844*|121E|Côte-Vertu/Muir|St-Laurent|55720|
