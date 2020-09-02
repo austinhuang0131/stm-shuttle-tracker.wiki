@@ -1,1 +1,1 @@
-* `113E-\?,\?,,0,\d+ => 54107,\d+ \d+:\d+` 113E, AL => Angrignon
+* `113E-\?,\?,,0,\d+ => 54107,\d+` => `113E-E,0,,0,Cégep André-Laurendeau => Métro Angrignon,Cégep André-Laurendeau => Angrignon Metro`
