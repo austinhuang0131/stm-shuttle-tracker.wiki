@@ -102,7 +102,7 @@
 * Anjou, stop 54675
   * *85*
 * Antoine-de-St-Exupéry (St-Leonard)
-  * (192)
+  * 192 stop 54840
   * Has extended no-stopping flag
 * Calixa-Lavallée (Mtl-Nord)
   * (48, 49, 69, 439)
@@ -211,7 +211,7 @@
 * Collège Mont-Royal
   * **185** (Small "École" flag, streetview spots the shuttle)
 * Collège Mont-Saint-Louis (Ahuntsic)
-  * **69**
+  * ***69*** stop 50387
 * Collège Pasteur (Cartierville)
   * (69)
 * Collège Regina Assumpta (Ahuntsic)
