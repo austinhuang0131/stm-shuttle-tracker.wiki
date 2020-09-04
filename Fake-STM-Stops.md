@@ -20,7 +20,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61341|105E (East)|Greaves Adventist® Academy (Other)|NDG|(51166)|
 |61351*|51E, 103E|Saint-Luc - CSL (CSDM)|CDNNDG|56414|
 |61352*|49E|Lester B. Pearson (EMSB)?|Mtl-Nord|None|
-|61360|171E|?|St-Laurent?|?|
+|61360|171E|Collège Bois-du-Boulogne (Cégep)?|Ahuntsic|None|
 |61362|160E (West)|Paul-Gérin-Lajoie-d'Outremont (CSMB)?|Outremont|None?|
 |61363*|186E|?|Mtl-Est|54419|
 |61365|186E|Polyvalente PAT (CSPI)|PAT|53981|
