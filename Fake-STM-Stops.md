@@ -4,12 +4,12 @@ While most school extras use a nearby stop as its starting point, some would sim
 
 ## First batch
 
-| ID | Route |School | Area | Real ID |
-|----|-------|-------|------|---------|
+| ID | Route | Location | Area | Real ID |
+|----|-------|----------|------|---------|
 |54036*|187E|Daniel-Johnson (CSPI)|PAT|53589|
 |54324|48E, 49E|Jean-Grou (CSPI)|RDP|60900|
 |56682|58E, 61E, 108E|Mgr-Richard (CSMB)|Verdun|61570|
-|59259|92E|Mont-Royal (CSMB)|Mont-Royal|None|
+|59259|92E (West)|Mont-Royal (CSMB)|Mont-Royal|None|
 |60348|55E|Lucien-Pagé (CSDM)|Parc-Ex|50935|
 |60354|179E|Evangeline (CSDM)?|Ahuntsic|50243?|
 |60358*|32E|Édouard-Montpetit (CSDM)|Hochelaga|53273?|
@@ -19,11 +19,11 @@ While most school extras use a nearby stop as its starting point, some would sim
 |60374|171E|Saint-Laurent (CSDM)|St-Laurent|59532|
 |61341|105E (East)|Greaves Adventist® Academy (Other)|NDG|(51166)|
 |61351*|51E, 103E|Saint-Luc - CSL (CSDM)|CDNNDG|56414|
-|61352*|49E|Lester B. Pearson (EMSB)?|Mtl-Nord|None|
 |61360|171E|Collège Bois-du-Boulogne (Cégep)?|Ahuntsic|None|
 |61362|160E (West)|Paul-Gérin-Lajoie-d'Outremont (CSMB)?|Outremont|None?|
 |61365|186E|Polyvalente PAT (CSPI)|PAT|53981|
 |61378|411E|Collegial Sainte-Anne (FEEP)|Lachine|57238|
+|61389|100E|Vanguard|St-Laurent|55655|
 |61597*|185E|Collège Mont-Royal (FEEP)|RDP|None|
 |61615|106E|CEA LaSalle - Clément (CSMB)?|LaSalle|56784?|
 |61706|119E (N), 121E|Pierre-Laporte (CSMB)|Mont-Royal|56089|
@@ -37,11 +37,33 @@ While most school extras use a nearby stop as its starting point, some would sim
 
 ## Second batch
 
-| ID | Route |School | Area | Real ID |
-|----|-------|-------|------|---------|
+| ID | Route | Location | Area | Real ID |
+|----|-------|----------|------|---------|
 |53133|49E (West)|?|RDP?|?|
-|54265*|49E|?|RDP|?|
-|61363*|186E|?|Mtl-Est|54419|
-|61535*|49E|?|RDP|?|
+|53332|186E|Sherbrooke / Pierre-Bernard|Hochelaga|61877|
+|54265/54264*|49E|(Somewhere on Gouin near CSJV)|RDP|None|
+|54323|92E (East)|Mont-Royal (CSMB)|Mont-Royal|None|
+|55344|128E|Saint-Laurent (CSMB)|St-Laurent|59532|
+|55519/60377|121E|LaurenHill? (Either campus?)|St-Laurent|?|
+|55794|128E|[CT Stinson](https://cptdb.ca/topic/10558-stm-centre-de-transport-stinson/?tab=comments#comment-367673)|St-Laurent|61371|
+|59706|90E, 123E|Royal West Academy|Mtl-West|None|
+|60351|69E (East), 146E (East)|Sophie-Barat (CSMB)|Ahuntsic|None|
+|60352|69E (West)|Sophie-Barat (CSMB)|Ahuntsic|None|
+|60368/60369|208E|des Sources (CSMB)|DDO|None|
+|60382|121E, 171E|Saint-Laurent (Pavillon Saint-Germain) (CSMB)?|St-Laurent|None?|
+|60712|45E|LINKS (EMSB)|Ahuntsic|50516|
+|60939|189E|?|Hochelaga?|None|
+|61170/61171|48E, 49E|?|Mtl-Nord?|?|
+|61352|44E|**CORRECTED** Collège d'Anjou|Anjou|(54680)|
+|61353|141E, 449E|?|Rosemont?|?|
+|61358|197E|?|Rosemont?|?|
+|61363*|186E|?|Mtl-Est|?|
+|61390|69E|?|Ahuntsic?|?|
+|61526/61527|18E, 185E|Marguerite-De Lajemmerais (CSMB)|Hochelaga|(53041)|
+|61531|449E|?|Rosemont?|?|
+|61532|119E|?|Outremont?|?|
+|61533|165E|Mont-Royal (CSMB)|Mont-Royal|None|
+|61534|161E|?|CSL|?|
+|61535*|48E, 49E|Jean-Grou (CSPI)???|RDP|?|
 |61837|69E (West)|?|Ahuntsic|?|
-|61875*|86E, 187E, 189E|Notre-Dame / Maria-Goretti?|PAT|(53846)|
+|61875*|86E, 187E, 189E (CSJV)|Notre-Dame / Maria-Goretti|PAT|(53846)|
