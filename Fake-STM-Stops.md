@@ -59,7 +59,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61363*|186E|?|Mtl-Est|?|
 |61389|100E|Vanguard|St-Laurent|55655|
 |61390|69E|?|Ahuntsic?|?|
-|61526/61527|18E, 185E|Marguerite-De Lajemmerais (CSMB)|Hochelaga|(53041)|
+|61526/61527|18E, 185E|Marguerite-De Lajemmerais (CSDM)|Hochelaga|(53041)|
 |61531|449E|?|Rosemont?|?|
 |61532|119E|?|Outremont?|?|
 |61533|165E|Mont-Royal (CSMB)|Mont-Royal|None|
