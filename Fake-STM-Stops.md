@@ -71,5 +71,11 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61613|161E|Bialik?|CSL||
 |61614|39E, 49E|Collège d'Anjou|Anjou|(54680)|
 |61703|179E|Pierre-Laporte (CSMB)?|Mont-Royal?|56083?|61705|121E|?|Ahuntsic?|?|
+|61758|69E|?|?|?|
 |61837|69E (West)|?|Ahuntsic|?|
+|61874|439E|Vincent-Massay|Rosemont|52395|
+|61875|189E (CSJV)|Gouin / Pierre-Mercure (No. 16810)|PAT|60182|
+|61883|197E|Père-Marquette (CSDM)|Rosemont|(51768)|
 |61875*|86E, 187E, 189E (CSJV)|Notre-Dame / Maria-Goretti|PAT|(53846)|
+|61915/61916|32E|(Internal stop?)|Mtl-Nord|55166?|
+|61917/61918|32E|(Internal stop?)|Hochelaga|53375?|
