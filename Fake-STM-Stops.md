@@ -23,7 +23,6 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61362|160E (West)|Paul-Gérin-Lajoie-d'Outremont (CSMB)?|Outremont|None?|
 |61365|186E|Polyvalente PAT (CSPI)|PAT|53981|
 |61378|411E|Collegial Sainte-Anne (FEEP)|Lachine|57238|
-|61389|100E|Vanguard|St-Laurent|55655|
 |61597*|185E|Collège Mont-Royal (FEEP)|RDP|None|
 |61615|106E|CEA LaSalle - Clément (CSMB)?|LaSalle|56784?|
 |61706|119E (N), 121E|Pierre-Laporte (CSMB)|Mont-Royal|56089|
@@ -52,12 +51,13 @@ While most school extras use a nearby stop as its starting point, some would sim
 |60368/60369|208E|des Sources (CSMB)|DDO|None|
 |60382|121E, 171E|Saint-Laurent (Pavillon Saint-Germain) (CSMB)?|St-Laurent|None?|
 |60712|45E|LINKS (EMSB)|Ahuntsic|50516|
-|60939|189E|?|Hochelaga?|None|
+|60939|189E|?|Hochelaga?|?|
 |61170/61171|48E, 49E|?|Mtl-Nord?|?|
 |61352|44E|**CORRECTED** Collège d'Anjou|Anjou|(54680)|
 |61353|141E, 449E|?|Rosemont?|?|
 |61358|197E|?|Rosemont?|?|
 |61363*|186E|?|Mtl-Est|?|
+|61389|100E|Vanguard|St-Laurent|55655|
 |61390|69E|?|Ahuntsic?|?|
 |61526/61527|18E, 185E|Marguerite-De Lajemmerais (CSMB)|Hochelaga|(53041)|
 |61531|449E|?|Rosemont?|?|
@@ -65,5 +65,11 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61533|165E|Mont-Royal (CSMB)|Mont-Royal|None|
 |61534|161E|?|CSL|?|
 |61535*|48E, 49E|Jean-Grou (CSPI)???|RDP|?|
+|61548|46E|?|Plateau?|?|
+|61557|202E|Vanguard|St-Laurent|None|
+|61608/61609|203E|Félix-Leclerc (CSMB)|Pointe-Claire|57629/57630|
+|61613|161E|Bialik?|CSL||
+|61614|39E, 49E|Collège d'Anjou|Anjou|(54680)|
+|61703|179E|Pierre-Laporte (CSMB)?|Mont-Royal?|56083?|61705|121E|?|Ahuntsic?|?|
 |61837|69E (West)|?|Ahuntsic|?|
 |61875*|86E, 187E, 189E (CSJV)|Notre-Dame / Maria-Goretti|PAT|(53846)|
