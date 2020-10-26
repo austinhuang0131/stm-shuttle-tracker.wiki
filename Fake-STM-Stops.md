@@ -68,7 +68,7 @@ While most school extras use a nearby stop as its starting point, some would sim
 |61548|46E|?|Plateau?|?|
 |61557|202E|Vanguard|St-Laurent|None|
 |61608/61609|203E|Félix-Leclerc (CSMB)|Pointe-Claire|57629/57630|
-|61613|161E|Bialik?|CSL||
+|61613|161E|Bialik?|CSL|56426?|
 |61614|39E, 49E|Collège d'Anjou|Anjou|(54680)|
 |61703|179E|Pierre-Laporte (CSMB)?|Mont-Royal?|56083?|61705|121E|?|Ahuntsic?|?|
 |61758|69E|?|?|?|
